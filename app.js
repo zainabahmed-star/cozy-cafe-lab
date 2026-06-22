@@ -4,8 +4,7 @@ const SeBtn = document.querySelector('#bg-color-btn')
 const BodyC = document.querySelector('body')
 //3
 const PraQ = document.querySelector('p')
-//4
-const AllEl = document.querySelectorAll('.highlight-title')
+
 
 // const liHome = document.querySelector('li')
 // const ulHome = document.querySelector('ul')
@@ -24,8 +23,8 @@ SeBtn.addEventListener('click', function(){
 PraQ.textContent = 'Life happens, coffee helps.'
 
 // 4
-
-// AllEl.style.fontStyle = 'italic'
+const AllEl = document.querySelector('.highlight-title')
+AllEl.style.fontStyle = 'italic'
 
 //5 
 
